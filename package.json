@@ -1,0 +1,24 @@
+{
+  "name": "hrms-employee-lifecycle-tests",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript POM automation for the OrangeHRM employee CRUD lifecycle",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "dotenv": "^18.0.10",
+    "winston": "^3.19.0"
+  }
+}
